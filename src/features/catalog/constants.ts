@@ -1,0 +1,1 @@
+export const CART_CONTROL_MIN_HEIGHT = 24;
